@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name — Resume</title>
+  <meta name="description" content="Personal resume and portfolio of Your Name." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📄</text></svg>" />
+</head>
+<body>
+  <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">🌙</button>
+
+  <main>
+    <!-- ===== Header ===== -->
+    <header class="hero">
+      <div class="hero-text">
+        <h1>Your Name</h1>
+        <p class="tagline">Software Engineer &middot; Builder &middot; Problem Solver</p>
+        <ul class="contact">
+          <li><a href="mailto:ptrparkr91@gmail.com">ptrparkr91@gmail.com</a></li>
+          <li><a href="https://github.com/your-handle" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><span>Your City, Country</span></li>
+        </ul>
+      </div>
+      <div class="avatar" aria-hidden="true">YN</div>
+    </header>
+
+    <!-- ===== Summary ===== -->
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        A short, punchy paragraph about who you are and what you do best.
+        Mention your years of experience, your core specialties, and the kind
+        of impact you like to have. Keep it to 2&ndash;3 sentences &mdash; this is
+        your elevator pitch.
+      </p>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Senior Software Engineer</h3>
+          <span class="date">2022 &ndash; Present</span>
+        </div>
+        <p class="org">Company Name &middot; City</p>
+        <ul>
+          <li>Led development of X, resulting in a Y% improvement in Z.</li>
+          <li>Built and shipped feature A used by N thousand users.</li>
+          <li>Mentored junior engineers and drove code-quality standards.</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Software Engineer</h3>
+          <span class="date">2019 &ndash; 2022</span>
+        </div>
+        <p class="org">Previous Company &middot; City</p>
+        <ul>
+          <li>Designed and implemented the B service in Go/Python/etc.</li>
+          <li>Reduced infrastructure costs by X% through optimization.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="card">
+          <h3>Project One</h3>
+          <p>A one-line description of what it does and why it's interesting.</p>
+          <a href="#" target="_blank" rel="noopener">View &rarr;</a>
+        </article>
+        <article class="card">
+          <h3>Project Two</h3>
+          <p>Another cool thing you built. Highlight the tech and the outcome.</p>
+          <a href="#" target="_blank" rel="noopener">View &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="tags">
+        <li>Python</li>
+        <li>JavaScript</li>
+        <li>TypeScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+        <li>Go</li>
+        <li>SQL</li>
+        <li>Docker</li>
+        <li>AWS</li>
+        <li>Git</li>
+      </ul>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education">
+      <h2>Education</h2>
+      <article class="entry">
+        <div class="entry-head">
+          <h3>B.Sc. in Computer Science</h3>
+          <span class="date">2015 &ndash; 2019</span>
+        </div>
+        <p class="org">University Name &middot; City</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Your Name. Built as a static site.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
